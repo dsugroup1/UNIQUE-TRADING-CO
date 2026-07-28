@@ -6,15 +6,34 @@ import { ArrowRight } from "lucide-react";
 export function QuoteForm() {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSuccess, setIsSuccess] = useState(false);
+  const [isError, setIsError] = useState(false);
 
-  const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
+  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     setIsSubmitting(true);
+    setIsError(false);
     
-    setTimeout(() => {
+    const formData = new FormData(e.currentTarget);
+    formData.append("access_key", "f2379081-3082-4aff-a87f-4a471394d960");
+
+    try {
+      const response = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        body: formData
+      });
+
+      const data = await response.json();
+      if (data.success) {
+        setIsSuccess(true);
+        e.currentTarget.reset();
+      } else {
+        setIsError(true);
+      }
+    } catch (error) {
+      setIsError(true);
+    } finally {
       setIsSubmitting(false);
-      setIsSuccess(true);
-    }, 1500);
+    }
   };
 
   if (isSuccess) {
@@ -24,7 +43,7 @@ export function QuoteForm() {
           Requirement Received
         </h3>
         <p className="text-brand-ivory/70 max-w-lg">
-          Thank you for providing the details. This is currently a frontend demonstration and your requirement has been logged locally.
+          Thank you for providing the details. We have received your requirement and will get back to you shortly.
         </p>
         <button
           onClick={() => setIsSuccess(false)}
@@ -39,121 +58,46 @@ export function QuoteForm() {
   return (
     <form onSubmit={handleSubmit} className="flex flex-col gap-12 bg-brand-offwhite p-8 md:p-12 lg:p-16 border border-brand-charcoal/10">
       
-      {/* 01 / Contact Details */}
       <div className="flex flex-col gap-8">
-        <div className="font-space-grotesk text-xs font-bold tracking-widest uppercase text-brand-rust border-b border-brand-charcoal/10 pb-4">
-          01 / Contact Information
-        </div>
-        
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div className="grid grid-cols-1 gap-8">
           <div className="flex flex-col gap-2">
             <label htmlFor="fullName" className="font-space-grotesk text-xs font-bold uppercase tracking-widest text-brand-charcoal">
               Full Name *
             </label>
-            <input type="text" id="fullName" required className="border-b border-brand-charcoal/20 bg-transparent py-4 focus:border-brand-rust focus:outline-none transition-colors" />
+            <input type="text" id="fullName" name="name" required className="border-b border-brand-charcoal/20 bg-transparent py-4 focus:border-brand-rust focus:outline-none transition-colors placeholder:text-brand-charcoal/30" placeholder="Your name" />
           </div>
-          <div className="flex flex-col gap-2">
-            <label htmlFor="companyName" className="font-space-grotesk text-xs font-bold uppercase tracking-widest text-brand-charcoal">
-              Company Name
-            </label>
-            <input type="text" id="companyName" className="border-b border-brand-charcoal/20 bg-transparent py-4 focus:border-brand-rust focus:outline-none transition-colors" />
+          
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div className="flex flex-col gap-2">
+              <label htmlFor="email" className="font-space-grotesk text-xs font-bold uppercase tracking-widest text-brand-charcoal">
+                Email Address *
+              </label>
+              <input type="email" id="email" name="email" required className="border-b border-brand-charcoal/20 bg-transparent py-4 focus:border-brand-rust focus:outline-none transition-colors placeholder:text-brand-charcoal/30" placeholder="Email address" />
+            </div>
+            
+            <div className="flex flex-col gap-2">
+              <label htmlFor="phone" className="font-space-grotesk text-xs font-bold uppercase tracking-widest text-brand-charcoal">
+                Phone Number *
+              </label>
+              <input type="tel" id="phone" name="phone" required className="border-b border-brand-charcoal/20 bg-transparent py-4 focus:border-brand-rust focus:outline-none transition-colors placeholder:text-brand-charcoal/30" placeholder="Contact number" />
+            </div>
           </div>
+          
           <div className="flex flex-col gap-2">
-            <label htmlFor="phone" className="font-space-grotesk text-xs font-bold uppercase tracking-widest text-brand-charcoal">
-              Phone Number *
+            <label htmlFor="message" className="font-space-grotesk text-xs font-bold uppercase tracking-widest text-brand-charcoal">
+              Message / Requirement *
             </label>
-            <input type="tel" id="phone" required className="border-b border-brand-charcoal/20 bg-transparent py-4 focus:border-brand-rust focus:outline-none transition-colors" />
-          </div>
-          <div className="flex flex-col gap-2">
-            <label htmlFor="email" className="font-space-grotesk text-xs font-bold uppercase tracking-widest text-brand-charcoal">
-              Email Address *
-            </label>
-            <input type="email" id="email" required className="border-b border-brand-charcoal/20 bg-transparent py-4 focus:border-brand-rust focus:outline-none transition-colors" />
+            <textarea id="message" name="message" required rows={4} className="border-b border-brand-charcoal/20 bg-transparent py-4 focus:border-brand-rust focus:outline-none transition-colors resize-none placeholder:text-brand-charcoal/30" placeholder="Please provide details about what needs to move..."></textarea>
           </div>
         </div>
       </div>
 
-      {/* 02 / Requirement Details */}
-      <div className="flex flex-col gap-8">
-        <div className="font-space-grotesk text-xs font-bold tracking-widest uppercase text-brand-rust border-b border-brand-charcoal/10 pb-4">
-          02 / Movement Details
-        </div>
-        
-        <div className="flex flex-col gap-2">
-          <label htmlFor="requirementType" className="font-space-grotesk text-xs font-bold uppercase tracking-widest text-brand-charcoal">
-            Requirement Type *
-          </label>
-          <select id="requirementType" required className="border-b border-brand-charcoal/20 bg-transparent py-4 focus:border-brand-rust focus:outline-none transition-colors appearance-none rounded-none">
-            <option value="">Select requirement type</option>
-            <option value="Trading Requirement">Trading Requirement</option>
-            <option value="Goods Movement">Goods Movement</option>
-            <option value="Transportation">Transportation</option>
-            <option value="Distribution">Distribution</option>
-            <option value="Supply Chain">Supply Chain</option>
-            <option value="B2B Logistics">B2B Logistics</option>
-            <option value="Other">Other</option>
-          </select>
-        </div>
-
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-          <div className="flex flex-col gap-2">
-            <label htmlFor="pickup" className="font-space-grotesk text-xs font-bold uppercase tracking-widest text-brand-charcoal">
-              Pickup / Source Location *
-            </label>
-            <input type="text" id="pickup" required className="border-b border-brand-charcoal/20 bg-transparent py-4 focus:border-brand-rust focus:outline-none transition-colors" />
+      <div className="mt-4 flex flex-col gap-4">
+        {isError && (
+          <div className="text-red-600 font-space-grotesk text-sm font-medium text-center md:text-left">
+            Something went wrong. Please try again later.
           </div>
-          <div className="flex flex-col gap-2">
-            <label htmlFor="destination" className="font-space-grotesk text-xs font-bold uppercase tracking-widest text-brand-charcoal">
-              Destination *
-            </label>
-            <input type="text" id="destination" required className="border-b border-brand-charcoal/20 bg-transparent py-4 focus:border-brand-rust focus:outline-none transition-colors" />
-          </div>
-        </div>
-
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-          <div className="flex flex-col gap-2">
-            <label htmlFor="typeOfGoods" className="font-space-grotesk text-xs font-bold uppercase tracking-widest text-brand-charcoal">
-              Type of Goods
-            </label>
-            <input type="text" id="typeOfGoods" className="border-b border-brand-charcoal/20 bg-transparent py-4 focus:border-brand-rust focus:outline-none transition-colors" />
-          </div>
-          <div className="flex flex-col gap-2">
-            <label htmlFor="quantity" className="font-space-grotesk text-xs font-bold uppercase tracking-widest text-brand-charcoal">
-              Approx. Quantity
-            </label>
-            <input type="text" id="quantity" className="border-b border-brand-charcoal/20 bg-transparent py-4 focus:border-brand-rust focus:outline-none transition-colors" />
-          </div>
-          <div className="flex flex-col gap-2">
-            <label htmlFor="weight" className="font-space-grotesk text-xs font-bold uppercase tracking-widest text-brand-charcoal">
-              Approx. Weight
-            </label>
-            <input type="text" id="weight" className="border-b border-brand-charcoal/20 bg-transparent py-4 focus:border-brand-rust focus:outline-none transition-colors" />
-          </div>
-        </div>
-        
-        <div className="flex flex-col gap-2">
-          <label htmlFor="preferredDate" className="font-space-grotesk text-xs font-bold uppercase tracking-widest text-brand-charcoal">
-            Preferred Date
-          </label>
-          <input type="date" id="preferredDate" className="border-b border-brand-charcoal/20 bg-transparent py-4 focus:border-brand-rust focus:outline-none transition-colors font-sans" />
-        </div>
-      </div>
-
-      {/* 03 / Additional Context */}
-      <div className="flex flex-col gap-8">
-        <div className="font-space-grotesk text-xs font-bold tracking-widest uppercase text-brand-rust border-b border-brand-charcoal/10 pb-4">
-          03 / Additional Context
-        </div>
-        
-        <div className="flex flex-col gap-2">
-          <label htmlFor="additionalRequirements" className="font-space-grotesk text-xs font-bold uppercase tracking-widest text-brand-charcoal">
-            Additional Requirements
-          </label>
-          <textarea id="additionalRequirements" rows={4} className="border-b border-brand-charcoal/20 bg-transparent py-4 focus:border-brand-rust focus:outline-none transition-colors resize-none placeholder:text-brand-charcoal/30" placeholder="Any specific handling instructions or conditions..."></textarea>
-        </div>
-      </div>
-
-      <div className="mt-4">
+        )}
         <button
           type="submit"
           disabled={isSubmitting}

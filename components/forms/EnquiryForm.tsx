@@ -6,17 +6,34 @@ import { ArrowRight } from "lucide-react";
 export function EnquiryForm() {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSuccess, setIsSuccess] = useState(false);
+  const [isError, setIsError] = useState(false);
 
-  const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
+  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     setIsSubmitting(true);
+    setIsError(false);
     
-    // Simulate form submission to a future API endpoint
-    setTimeout(() => {
+    const formData = new FormData(e.currentTarget);
+    formData.append("access_key", "f2379081-3082-4aff-a87f-4a471394d960");
+
+    try {
+      const response = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        body: formData
+      });
+
+      const data = await response.json();
+      if (data.success) {
+        setIsSuccess(true);
+        e.currentTarget.reset();
+      } else {
+        setIsError(true);
+      }
+    } catch (error) {
+      setIsError(true);
+    } finally {
       setIsSubmitting(false);
-      setIsSuccess(true);
-      // Reset form or show success state
-    }, 1500);
+    }
   };
 
   if (isSuccess) {
@@ -26,7 +43,7 @@ export function EnquiryForm() {
           Requirement Received
         </h3>
         <p className="text-brand-ivory/70 max-w-md">
-          Thank you for sharing your requirement. This system is currently in development and your message has been logged locally.
+          Thank you for sharing your requirement. We have received your message and will get back to you shortly.
         </p>
         <button
           onClick={() => setIsSuccess(false)}
@@ -47,6 +64,7 @@ export function EnquiryForm() {
         <input
           type="text"
           id="fullName"
+          name="name"
           required
           className="border-b border-brand-charcoal/20 bg-transparent py-4 text-brand-charcoal placeholder:text-brand-charcoal/30 focus:border-brand-rust focus:outline-none transition-colors"
           placeholder="Your name"
@@ -61,6 +79,7 @@ export function EnquiryForm() {
           <input
             type="tel"
             id="phone"
+            name="phone"
             required
             className="border-b border-brand-charcoal/20 bg-transparent py-4 text-brand-charcoal placeholder:text-brand-charcoal/30 focus:border-brand-rust focus:outline-none transition-colors"
             placeholder="Contact number"
@@ -73,6 +92,7 @@ export function EnquiryForm() {
           <input
             type="email"
             id="email"
+            name="email"
             required
             className="border-b border-brand-charcoal/20 bg-transparent py-4 text-brand-charcoal placeholder:text-brand-charcoal/30 focus:border-brand-rust focus:outline-none transition-colors"
             placeholder="Email address"
@@ -88,6 +108,7 @@ export function EnquiryForm() {
         </label>
         <textarea
           id="message"
+          name="message"
           required
           rows={4}
           className="border-b border-brand-charcoal/20 bg-transparent py-4 text-brand-charcoal placeholder:text-brand-charcoal/30 focus:border-brand-rust focus:outline-none transition-colors resize-none"
@@ -95,7 +116,12 @@ export function EnquiryForm() {
         ></textarea>
       </div>
 
-      <div className="mt-8">
+      <div className="mt-8 flex flex-col gap-4">
+        {isError && (
+          <div className="text-red-600 font-space-grotesk text-sm font-medium">
+            Something went wrong. Please try again later.
+          </div>
+        )}
         <button
           type="submit"
           disabled={isSubmitting}
