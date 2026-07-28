@@ -7,32 +7,32 @@ export interface Service {
 export const services: Service[] = [
   {
     id: "01",
-    title: "TRADING SUPPORT",
-    description: "Business-focused support around commercial trading requirements and the coordination involved in moving goods.",
+    title: "SEA FREIGHT (FCL & LCL)",
+    description: "Reliable and cost-effective ocean freight solutions connecting India with China, Hong Kong, and Indonesia.",
   },
   {
     id: "02",
-    title: "GOODS MOVEMENT",
-    description: "Practical coordination for commercial goods that need to move between locations.",
+    title: "AIR CARGO",
+    description: "Express air freight services for time-critical shipments across key Asian trade lanes.",
   },
   {
     id: "03",
-    title: "TRANSPORTATION COORDINATION",
-    description: "Support for organizing transportation requirements with attention to communication and execution.",
+    title: "CUSTOMS BROKERAGE",
+    description: "Expert handling of customs documentation and clearance procedures for smooth cross-border movement.",
   },
   {
     id: "04",
-    title: "DISTRIBUTION SUPPORT",
-    description: "Helping businesses coordinate the movement of goods toward their intended distribution points.",
+    title: "DOOR TO DOOR DELIVERY",
+    description: "End-to-end logistics coordination from supplier warehouse to final destination.",
   },
   {
     id: "05",
-    title: "SUPPLY CHAIN SUPPORT",
-    description: "Practical support around different stages of commercial movement and distribution.",
+    title: "WAREHOUSING & DISTRIBUTION",
+    description: "Secure storage and efficient distribution networks to manage your international supply chain.",
   },
   {
     id: "06",
-    title: "B2B LOGISTICS",
-    description: "Logistics coordination designed around the movement requirements of businesses.",
+    title: "CROSS-BORDER TRADE",
+    description: "Strategic support for businesses navigating international trade regulations and supply chain optimization.",
   },
 ];

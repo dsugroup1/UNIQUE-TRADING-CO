@@ -1,11 +1,12 @@
 export function TradeStrip() {
   const items = [
-    "TRADE",
-    "TRANSPORT",
-    "DISTRIBUTION",
-    "COORDINATION",
-    "SUPPLY",
-    "BUSINESS MOVEMENT",
+    "SEA FREIGHT",
+    "AIR CARGO",
+    "CHINA",
+    "HONG KONG",
+    "INDONESIA",
+    "CUSTOMS CLEARANCE",
+    "CROSS-BORDER",
   ];
 
   // Repeat items for seamless marquee

@@ -8,12 +8,12 @@ export function IndustriesPreview() {
         <div className="mb-20">
           <SectionHeading 
             number="04"
-            subtitle="Business Sectors"
-            title="Movement Across Commercial Sectors."
+            subtitle="Trade Lanes & Logistics"
+            title="Movement Across Global Networks."
             className="text-brand-ivory"
           />
           <p className="text-brand-ivory/60 mt-8 max-w-xl text-base leading-relaxed">
-            Trading, transportation and distribution requirements can arise across a wide range of business sectors.
+            International freight forwarding and supply chain solutions tailored for specific trade routes and logistics demands.
           </p>
         </div>
 

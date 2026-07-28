@@ -12,12 +12,12 @@ export function DelhiSection() {
           
           <div className="flex flex-col gap-8 order-2 lg:order-1">
             <h2 className="font-space-grotesk text-4xl md:text-5xl lg:text-6xl font-bold uppercase tracking-tight leading-[1.1] text-brand-charcoal text-reveal">
-              <div>Rooted In</div>
-              <div>Delhi&apos;s Commercial Heart.</div>
+              <div>Connecting India</div>
+              <div>To The East.</div>
             </h2>
             
             <p className="text-base text-brand-charcoal/80 leading-relaxed max-w-md">
-              Unique Trading Co operates from Chawri Bazar, one of Delhi&apos;s established commercial areas, placing the business within a market environment shaped by trade, distribution and commerce.
+              Unique Trading Co operates as a central node in international supply chains, placing our business within a global network shaped by cross-border trade, ocean freight, and strategic distribution.
             </p>
           </div>
 
@@ -30,7 +30,7 @@ export function DelhiSection() {
               <div className="absolute bottom-0 right-0 w-4 h-4 border-b border-r border-brand-charcoal translate-x-[1px] translate-y-[1px]"></div>
 
               <div className="font-space-grotesk text-[10px] font-bold tracking-[0.2em] uppercase text-brand-charcoal/50 mb-12">
-                DESTINATION /
+                GLOBAL HEADQUARTERS /
               </div>
 
               <div className="flex flex-col gap-2 font-space-grotesk font-bold uppercase tracking-widest text-brand-charcoal">

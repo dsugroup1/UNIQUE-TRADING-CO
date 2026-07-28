@@ -4,12 +4,12 @@ export interface Industry {
 }
 
 export const industries: Industry[] = [
-  { id: "01", name: "GENERAL TRADE" },
-  { id: "02", name: "WHOLESALE" },
-  { id: "03", name: "RETAIL" },
-  { id: "04", name: "MANUFACTURING" },
-  { id: "05", name: "CONSUMER GOODS" },
-  { id: "06", name: "DISTRIBUTION" },
-  { id: "07", name: "COMMERCIAL SUPPLIES" },
-  { id: "08", name: "B2B COMMERCE" },
+  { id: "01", name: "CHINA TRADE LANE" },
+  { id: "02", name: "HONG KONG TRADE LANE" },
+  { id: "03", name: "INDONESIA TRADE LANE" },
+  { id: "04", name: "SEA FREIGHT (FCL/LCL)" },
+  { id: "05", name: "AIR CARGO" },
+  { id: "06", name: "CUSTOMS BROKERAGE" },
+  { id: "07", name: "WAREHOUSING" },
+  { id: "08", name: "CROSS-BORDER E-COMMERCE" },
 ];

@@ -7,15 +7,15 @@ export function BrandStatement() {
         
         <div className="flex flex-col gap-8">
           <h2 className="font-space-grotesk text-6xl md:text-8xl lg:text-9xl font-bold uppercase tracking-tighter leading-[0.85] text-brand-charcoal text-reveal">
-            <div>Trade.</div>
-            <div>Move.</div>
-            <div>Distribute.</div>
-            <div className="text-brand-rust">Repeat.</div>
+            <div>India.</div>
+            <div>China.</div>
+            <div>Hong Kong.</div>
+            <div className="text-brand-rust">Indonesia.</div>
           </h2>
           
           <div className="flex flex-col md:flex-row gap-8 items-start md:items-end justify-between mt-8">
             <p className="text-xl md:text-2xl text-brand-charcoal/80 leading-snug max-w-lg font-medium">
-              Commercial movement is a continuous process. Our approach is built around helping businesses keep that process organized.
+              Global trade requires seamless connectivity. We bridge the gap between Indian businesses and key Asian markets through reliable freight forwarding.
             </p>
             
             <div className="flex gap-4 text-brand-rust">

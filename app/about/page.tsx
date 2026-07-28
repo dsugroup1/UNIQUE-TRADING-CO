@@ -4,7 +4,7 @@ import { SectionHeading } from "@/components/shared/SectionHeading";
 
 export const metadata = {
   title: "About | Unique Trading Co",
-  description: "Unique Trading Co is a Delhi-based business focused on commercial trading, logistics coordination and goods movement requirements.",
+  description: "Unique Trading Co is an international freight forwarder connecting India with key Asian markets including China, Hong Kong, and Indonesia.",
 };
 
 export default function AboutPage() {
@@ -18,11 +18,11 @@ export default function AboutPage() {
               ABOUT / UNIQUE TRADING CO
             </div>
             <h1 className="font-space-grotesk text-5xl md:text-7xl lg:text-8xl font-bold uppercase tracking-tighter leading-[0.9] text-brand-charcoal text-reveal">
-              <div>Business is built</div>
-              <div>on connections.</div>
+              <div>Global trade is</div>
+              <div>built on connections.</div>
             </h1>
             <p className="text-xl md:text-2xl text-brand-charcoal/80 leading-snug font-medium mt-4">
-              Unique Trading Co is a Delhi-based business focused on commercial trading, logistics coordination and goods movement requirements.
+              Unique Trading Co is an international freight forwarder specializing in reliable ocean and air logistics, connecting Indian businesses with China, Hong Kong, and Indonesia.
             </p>
           </div>
         </div>
@@ -32,8 +32,8 @@ export default function AboutPage() {
       <section className="px-6 mb-24 lg:mb-32 max-w-[1920px] mx-auto clip-reveal">
         <div className="relative w-full aspect-[21/9] min-h-[400px]">
           <Image
-            src="https://images.unsplash.com/photo-1542296332-2e4473faf563?q=80&w=2070&auto=format&fit=crop"
-            alt="Commercial distribution network"
+            src="https://images.unsplash.com/photo-1541628178121-6d7c71d0e14f?q=80&w=2070&auto=format&fit=crop"
+            alt="International shipping and global freight"
             fill
             className="object-cover grayscale-[0.3]"
             priority
@@ -51,13 +51,13 @@ export default function AboutPage() {
               <SectionHeading 
                 number="01"
                 subtitle="Who We Are"
-                title="Trading With Purpose."
+                title="Forwarding With Purpose."
               />
               <p className="text-base text-brand-charcoal/80 leading-relaxed">
-                Unique Trading Co operates as a reliable point of coordination for businesses that need to trade and move goods. Based in the commercial center of Delhi, our positioning is built on practical logic rather than complicated logistics jargon.
+                Unique Trading Co operates as a reliable logistics partner for businesses navigating international trade. With a strong presence in India, we specialize in bridging supply chains with China, Hong Kong, and Indonesia. Our approach is built on practical logistics execution rather than complicated industry jargon.
               </p>
               <p className="text-base text-brand-charcoal/80 leading-relaxed">
-                Whether organizing trading requirements or coordinating supply chain movements, we aim to deliver clarity and professional handling for every commercial necessity.
+                Whether organizing FCL/LCL ocean freight or coordinating express air cargo, we aim to deliver clarity, speed, and professional handling for every cross-border shipment.
               </p>
             </div>
 
@@ -109,7 +109,7 @@ export default function AboutPage() {
                 03 / Our Mission
               </div>
               <p className="text-2xl md:text-3xl lg:text-4xl font-space-grotesk font-bold uppercase tracking-tight leading-snug">
-                &quot;To support commercial requirements through practical trading, logistics and distribution coordination.&quot;
+                &quot;To simplify international trade by providing reliable freight forwarding, customs clearance, and cross-border logistics.&quot;
               </p>
             </div>
 
@@ -118,7 +118,7 @@ export default function AboutPage() {
                 04 / Our Vision
               </div>
               <p className="text-2xl md:text-3xl lg:text-4xl font-space-grotesk font-bold uppercase tracking-tight leading-snug text-brand-ivory/70">
-                &quot;To build dependable business relationships through clarity, responsibility and consistent commercial coordination.&quot;
+                &quot;To build seamless global supply chains through clarity, responsibility and consistent international coordination.&quot;
               </p>
             </div>
 
@@ -139,7 +139,7 @@ export default function AboutPage() {
             <div className="hover:text-brand-charcoal transition-colors duration-500">Reliability</div>
             <div className="hover:text-brand-charcoal transition-colors duration-500">Adaptability</div>
             <div className="hover:text-brand-charcoal transition-colors duration-500">Coordination</div>
-            <div className="hover:text-brand-charcoal transition-colors duration-500 text-brand-rust/20 hover:text-brand-rust">Business Focus</div>
+            <div className="hover:text-brand-charcoal transition-colors duration-500 text-brand-rust/20 hover:text-brand-rust">Global Focus</div>
           </div>
         </div>
       </section>

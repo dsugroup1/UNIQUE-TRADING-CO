@@ -2,8 +2,8 @@ import { industries } from "@/data/industries";
 import { ArrowLink } from "@/components/shared/ArrowLink";
 
 export const metadata = {
-  title: "Industries | Unique Trading Co",
-  description: "Trading, transportation and distribution requirements across a wide range of business sectors.",
+  title: "Trade Lanes & Logistics | Unique Trading Co",
+  description: "International freight forwarding and supply chain solutions for global trade routes.",
 };
 
 export default function IndustriesPage() {
@@ -14,14 +14,14 @@ export default function IndustriesPage() {
         <div className="container mx-auto px-6 max-w-7xl">
           <div className="flex flex-col gap-8 max-w-4xl text-reveal">
             <div className="font-space-grotesk text-xs font-bold tracking-[0.2em] uppercase text-brand-rust">
-              INDUSTRIES / UNIQUE TRADING CO
+              TRADE LANES & SECTORS / UNIQUE TRADING CO
             </div>
             <h1 className="font-space-grotesk text-5xl md:text-7xl lg:text-8xl font-bold uppercase tracking-tighter leading-[0.9] text-brand-charcoal">
-              <div>Different Businesses.</div>
-              <div>Different Requirements.</div>
+              <div>Global Markets.</div>
+              <div>Connected Logistics.</div>
             </h1>
             <p className="text-xl md:text-2xl text-brand-charcoal/80 leading-snug font-medium mt-4 max-w-2xl">
-              Goods movement varies according to product type, destination, quantity and commercial requirements.
+              Cross-border trade requires specialized knowledge of specific trade lanes, regional customs, and optimized cargo movement.
             </p>
           </div>
         </div>

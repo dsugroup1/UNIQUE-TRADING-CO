@@ -4,7 +4,7 @@ import { ArrowRight } from "lucide-react";
 
 export const metadata = {
   title: "Contact | Unique Trading Co",
-  description: "Tell us about your trading, transportation or distribution requirement.",
+  description: "Tell us about your international freight, customs, or cross-border trade requirement.",
 };
 
 export default function ContactPage() {
@@ -18,10 +18,10 @@ export default function ContactPage() {
             </div>
             <h1 className="font-space-grotesk text-5xl md:text-7xl lg:text-8xl font-bold uppercase tracking-tighter leading-[0.9] text-brand-charcoal">
               <div>Start with</div>
-              <div>the requirement.</div>
+              <div>your logistics needs.</div>
             </h1>
             <p className="text-xl md:text-2xl text-brand-charcoal/80 leading-snug font-medium mt-4 max-w-2xl">
-              Tell us about your trading, transportation or distribution requirement.
+              Tell us about your international freight, customs clearance, or cross-border distribution requirements.
             </p>
           </div>
         </div>
@@ -67,7 +67,7 @@ export default function ContactPage() {
                   Note
                 </h3>
                 <p className="text-brand-charcoal/70 text-sm leading-relaxed">
-                  Please provide as much detail as possible in your message so we can understand the full scope of the required movement or coordination.
+                  Please provide as much detail as possible in your message so we can understand the full scope of your required global shipment, including origin and destination ports.
                 </p>
               </div>
             </div>

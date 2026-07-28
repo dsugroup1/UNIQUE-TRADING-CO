@@ -10,22 +10,22 @@ export function Hero() {
           {/* Left Content */}
           <div className="flex flex-col gap-8 z-10 order-2 lg:order-1">
             <div className="font-space-grotesk text-xs font-bold tracking-[0.2em] uppercase text-brand-rust">
-              TRADING / LOGISTICS / DISTRIBUTION
+              GLOBAL LOGISTICS / AIR & SEA FREIGHT / CUSTOMS
             </div>
             
             <div className="flex flex-col gap-4 text-reveal">
               <h1 className="font-space-grotesk text-5xl md:text-7xl lg:text-8xl font-bold uppercase tracking-tighter leading-[0.9] text-brand-charcoal">
-                Business<br />
+                Global Freight<br />
                 In Motion.
               </h1>
               <h2 className="font-space-grotesk text-lg md:text-xl font-bold uppercase tracking-widest text-brand-charcoal/70 mt-4">
-                TRADING WITH PURPOSE.<br />
-                MOVEMENT WITH CLARITY.
+                CONNECTING INDIA TO THE WORLD.<br />
+                CHINA • HONG KONG • INDONESIA
               </h2>
             </div>
             
             <p className="max-w-md text-base text-brand-charcoal/80 leading-relaxed">
-              Unique Trading Co is a Delhi-based business focused on supporting commercial trading, logistics coordination and the movement of goods through practical, business-oriented solutions.
+              Unique Trading Co is a premier international freight forwarder delivering seamless ocean and air logistics, bridging Indian businesses with critical markets across China, Hong Kong, and Indonesia.
             </p>
 
             <div className="flex flex-col sm:flex-row items-start sm:items-center gap-6 mt-4">
@@ -42,8 +42,8 @@ export function Hero() {
           <div className="relative w-full aspect-square lg:aspect-[4/5] z-0 order-1 lg:order-2 clip-reveal">
             <div className="absolute inset-0 bg-brand-beige">
               <Image
-                src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?q=80&w=2070&auto=format&fit=crop"
-                alt="Stacked commercial goods in warehouse"
+                src="https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?q=80&w=2070&auto=format&fit=crop"
+                alt="Global container shipping port"
                 fill
                 className="object-cover mix-blend-multiply opacity-90 grayscale-[0.3]"
                 priority
@@ -58,8 +58,8 @@ export function Hero() {
             
             <div className="absolute bottom-6 left-6 font-space-grotesk text-xs font-bold tracking-[0.2em] uppercase text-brand-ivory/90 mix-blend-overlay">
               <div className="w-12 h-[1px] bg-brand-ivory/50 mb-4"></div>
-              DELHI<br />
-              TRADE / MOVE / DISTRIBUTE
+              GLOBAL<br />
+              SEA FREIGHT / AIR CARGO / CUSTOMS
             </div>
 
             {/* Subtle grid texture overlay */}

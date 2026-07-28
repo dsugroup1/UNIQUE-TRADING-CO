@@ -5,17 +5,17 @@ import { cn } from "@/lib/utils";
 
 export const metadata = {
   title: "Services | Unique Trading Co",
-  description: "Solutions for commercial movement, trading requirements, and logistics coordination.",
+  description: "Global freight forwarding solutions, sea/air cargo, and customs clearance.",
 };
 
 export default function ServicesPage() {
   const images = [
-    "https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?q=80&w=2070&auto=format&fit=crop", // Trading Support
-    "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?q=80&w=2070&auto=format&fit=crop", // Goods Movement
-    "https://images.unsplash.com/photo-1519003722824-194d4455a60c?q=80&w=2075&auto=format&fit=crop", // Transportation
-    "https://images.unsplash.com/photo-1553413077-190dd305871c?q=80&w=2070&auto=format&fit=crop", // Distribution
-    "https://images.unsplash.com/photo-1566847416390-32b005cb3827?q=80&w=2070&auto=format&fit=crop", // Supply Chain
-    "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?q=80&w=2070&auto=format&fit=crop", // B2B Logistics
+    "https://images.unsplash.com/photo-1578575437130-527eed3abbec?q=80&w=2070&auto=format&fit=crop", // Sea Freight
+    "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?q=80&w=2074&auto=format&fit=crop", // Air Cargo
+    "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?q=80&w=2070&auto=format&fit=crop", // Customs
+    "https://images.unsplash.com/photo-1553413077-190dd305871c?q=80&w=2070&auto=format&fit=crop", // Door to Door
+    "https://images.unsplash.com/photo-1566847416390-32b005cb3827?q=80&w=2070&auto=format&fit=crop", // Warehousing
+    "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?q=80&w=2070&auto=format&fit=crop", // Cross-border
   ];
 
   return (
@@ -29,10 +29,10 @@ export default function ServicesPage() {
             </div>
             <h1 className="font-space-grotesk text-5xl md:text-7xl lg:text-8xl font-bold uppercase tracking-tighter leading-[0.9]">
               <div>Solutions for</div>
-              <div>Commercial Movement.</div>
+              <div>Global Freight.</div>
             </h1>
             <p className="text-xl md:text-2xl text-brand-ivory/70 leading-snug font-medium mt-4">
-              From trading requirements to transportation and distribution coordination, every movement begins with understanding what the business needs.
+              From ocean freight to air cargo and customs clearance, every movement begins with understanding the specific logistics demands of your international business.
             </p>
           </div>
         </div>

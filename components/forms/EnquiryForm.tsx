@@ -40,30 +40,17 @@ export function EnquiryForm() {
 
   return (
     <form onSubmit={handleSubmit} className="flex flex-col gap-8">
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-        <div className="flex flex-col gap-2">
-          <label htmlFor="fullName" className="font-space-grotesk text-xs font-bold uppercase tracking-widest text-brand-charcoal">
-            Full Name *
-          </label>
-          <input
-            type="text"
-            id="fullName"
-            required
-            className="border-b border-brand-charcoal/20 bg-transparent py-4 text-brand-charcoal placeholder:text-brand-charcoal/30 focus:border-brand-rust focus:outline-none transition-colors"
-            placeholder="Your name"
-          />
-        </div>
-        <div className="flex flex-col gap-2">
-          <label htmlFor="companyName" className="font-space-grotesk text-xs font-bold uppercase tracking-widest text-brand-charcoal">
-            Company Name
-          </label>
-          <input
-            type="text"
-            id="companyName"
-            className="border-b border-brand-charcoal/20 bg-transparent py-4 text-brand-charcoal placeholder:text-brand-charcoal/30 focus:border-brand-rust focus:outline-none transition-colors"
-            placeholder="Your company"
-          />
-        </div>
+      <div className="flex flex-col gap-2">
+        <label htmlFor="fullName" className="font-space-grotesk text-xs font-bold uppercase tracking-widest text-brand-charcoal">
+          Full Name *
+        </label>
+        <input
+          type="text"
+          id="fullName"
+          required
+          className="border-b border-brand-charcoal/20 bg-transparent py-4 text-brand-charcoal placeholder:text-brand-charcoal/30 focus:border-brand-rust focus:outline-none transition-colors"
+          placeholder="Your name"
+        />
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
@@ -93,50 +80,7 @@ export function EnquiryForm() {
         </div>
       </div>
 
-      <div className="flex flex-col gap-2">
-        <label htmlFor="requirementType" className="font-space-grotesk text-xs font-bold uppercase tracking-widest text-brand-charcoal">
-          Requirement Type *
-        </label>
-        <select
-          id="requirementType"
-          required
-          className="border-b border-brand-charcoal/20 bg-transparent py-4 text-brand-charcoal focus:border-brand-rust focus:outline-none transition-colors appearance-none"
-        >
-          <option value="">Select a requirement</option>
-          <option value="Trading Requirement">Trading Requirement</option>
-          <option value="Goods Movement">Goods Movement</option>
-          <option value="Transportation">Transportation</option>
-          <option value="Distribution">Distribution</option>
-          <option value="Supply Chain">Supply Chain</option>
-          <option value="B2B Logistics">B2B Logistics</option>
-          <option value="Other">Other</option>
-        </select>
-      </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-        <div className="flex flex-col gap-2">
-          <label htmlFor="pickup" className="font-space-grotesk text-xs font-bold uppercase tracking-widest text-brand-charcoal">
-            Pickup / Source Location
-          </label>
-          <input
-            type="text"
-            id="pickup"
-            className="border-b border-brand-charcoal/20 bg-transparent py-4 text-brand-charcoal placeholder:text-brand-charcoal/30 focus:border-brand-rust focus:outline-none transition-colors"
-            placeholder="City or area"
-          />
-        </div>
-        <div className="flex flex-col gap-2">
-          <label htmlFor="destination" className="font-space-grotesk text-xs font-bold uppercase tracking-widest text-brand-charcoal">
-            Delivery / Destination Location
-          </label>
-          <input
-            type="text"
-            id="destination"
-            className="border-b border-brand-charcoal/20 bg-transparent py-4 text-brand-charcoal placeholder:text-brand-charcoal/30 focus:border-brand-rust focus:outline-none transition-colors"
-            placeholder="City or area"
-          />
-        </div>
-      </div>
 
       <div className="flex flex-col gap-2">
         <label htmlFor="message" className="font-space-grotesk text-xs font-bold uppercase tracking-widest text-brand-charcoal">

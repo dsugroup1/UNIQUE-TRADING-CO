@@ -3,20 +3,20 @@
 export function Principles() {
   const principles = [
     {
-      title: "CLARITY",
-      description: "Clear communication helps keep commercial requirements understood.",
+      title: "RELIABILITY",
+      description: "Consistent and secure freight forwarding for time-sensitive cargo.",
     },
     {
-      title: "COORDINATION",
-      description: "Goods movement depends on different activities working together.",
+      title: "GLOBAL REACH",
+      description: "Strategic presence across India, China, Hong Kong, and Indonesia.",
     },
     {
-      title: "RESPONSIBILITY",
-      description: "Business requirements deserve careful and professional handling.",
+      title: "COMPLIANCE",
+      description: "Expert navigation of international customs and trade regulations.",
     },
     {
-      title: "ADAPTABILITY",
-      description: "Different movements can require different approaches.",
+      title: "EFFICIENCY",
+      description: "Optimized logistics routes to minimize transit times and costs.",
     },
   ];
 

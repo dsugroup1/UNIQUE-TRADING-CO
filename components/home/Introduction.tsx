@@ -17,11 +17,11 @@ export function Introduction() {
 
           <div className="lg:col-span-5 flex flex-col gap-8 lg:pt-8">
             <p className="text-xl md:text-2xl font-medium leading-snug text-brand-charcoal">
-              Behind every commercial requirement is a chain of coordination — sourcing, movement, distribution and delivery. Unique Trading Co approaches these requirements with a practical, business-focused mindset.
+              Behind every international trade is a complex chain of coordination — from origin port to final destination. Unique Trading Co approaches global freight forwarding with a practical, business-focused mindset.
             </p>
             
             <p className="text-base text-brand-charcoal/70 leading-relaxed max-w-md">
-              Based in Delhi, we focus on supporting trading and logistics requirements through clear communication and structured coordination.
+              Connecting India with the major economic hubs of China, Hong Kong, and Indonesia, we simplify cross-border logistics through clear communication and structured execution.
             </p>
 
             <div className="pt-4 border-t border-brand-charcoal/10">
